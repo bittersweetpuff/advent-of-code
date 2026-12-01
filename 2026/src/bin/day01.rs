@@ -22,4 +22,13 @@ fn main() {
         "Multiplying 3 most popular IDs together gives: {}",
         part1_result
     );
+
+    let part2_result = count_vec[count_vec.len() - 1].0
+        * count_vec[count_vec.len() - 2].0
+        * count_vec[count_vec.len() - 3].0;
+
+    println!(
+        "Multiplying 3 least popular IDs together gives: {}",
+        part2_result
+    );
 }
