@@ -2,3 +2,4 @@
 *.out
 uv.lock
 .venv
+*/target
