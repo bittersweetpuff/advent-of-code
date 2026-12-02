@@ -23,7 +23,7 @@ My attempts at Advent of Code challanges
 |        | Solved           | Language         |
 |--------|------------------|------------------|
 | Day 1  | &#11088;&#11088; | Rust             |
-| Day 2  |                  |                  |
+| Day 2  | &#11088;&#11088; | Rust             |
 | Day 3  |                  |                  |
 | Day 4  |                  |                  |
 | Day 5  |                  |                  |
